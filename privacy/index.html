@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy · GRIT WOD Timer &amp; Video</title>
-  <meta name="description" content="How GRIT handles workouts, heart rate, recordings, permissions, sharing and deletion on iPhone and iPad.">
+  <meta name="description" content="How GRIT handles workouts, heart rate, recordings, permissions, sharing and deletion on iPhone, iPad, Apple Watch and Garmin watches.">
   <link rel="canonical" href="https://serhiimakogon.github.io/grit-support/privacy/">
   <link rel="icon" href="../icon.png">
   <link rel="stylesheet" href="../style.css">
@@ -16,27 +16,42 @@
   </header>
   <main>
     <article>
-      <p class="eyebrow">GRIT · Updated <time datetime="2026-12-13">December 13, 2026</time></p>
+      <p class="eyebrow">GRIT · Updated <time datetime="2026-12-17">December 17, 2026</time></p>
       <h1>Privacy Policy</h1>
       <p class="lead">GRIT works offline. Your workouts, heart rate readings and videos stay on your device unless you share them or use system services such as Photos or device backups.</p>
       <p>I’m Serhii Makogon, the developer of GRIT for iPhone and iPad. The app does not send me your personal data. It has no accounts, advertising, tracking or third-party analytics. I do not sell your information or share it with advertisers.</p>
       <h2>Workout history</h2>
-      <p>GRIT stores workout times, timer mode, duration and available round counts locally to show your history and generate reports. A workout may also include a reference to a local video, heart rate readings and the maximum heart rate you entered.</p>
+      <p>GRIT stores workout times, timer mode, duration and available round counts locally to show your history and generate reports. A workout may also include a reference to a local video, heart rate readings and the maximum heart rate you entered. It also keeps the timer settings used, the names and settings of templates you save, and an unfinished workout until you resume, save or discard it.</p>
       <h2>Bluetooth and heart rate</h2>
-      <p>If you choose to connect a Bluetooth heart rate sensor, GRIT uses its identifier to reconnect. The app displays your pulse and saves readings during active workouts to draw graphs and estimate time in training zones. It uses the maximum you enter for these estimates. GRIT does not access Apple Health.</p>
+      <p>If you choose to connect a Bluetooth heart rate sensor, GRIT uses its identifier to reconnect. The app displays your pulse and saves readings during active workouts to draw graphs and estimate time in training zones. It uses the maximum you enter for these estimates.</p>
+      <p>A Garmin watch can act as such a sensor when you turn on its heart rate broadcast. While it broadcasts, any nearby Bluetooth receiver can read your pulse, not only GRIT. Turn broadcasting off on the watch when your workout ends.</p>
+
+      <h2 id="apple-watch">Apple Watch and Apple Health</h2>
+      <p>The GRIT app for Apple Watch runs timers you send from your iPhone. To keep the timer and haptics running with your wrist down, it runs a workout session with Apple Health. When you first start a workout, the watch asks to read heart rate and to save workouts; the iPhone asks only to share workouts so it can start and show the watch workout. GRIT on the iPhone never reads your Health data.</p>
+      <p>Saving workouts to Health is off until you turn it on in GRIT on the watch. With it off, the workout is discarded from Health when it ends. The watch sends the finished workout, including heart rate readings, to GRIT on your iPhone over Apple’s watch connection. GRIT never sends your images, recognized text or Health samples to the watch, and never writes copied readings back to Health. Data from Apple Health is not used for advertising and is not shared with me or anyone else.</p>
+
+      <h2 id="garmin">Garmin watches</h2>
+      <p>The GRIT app for Garmin watches (Connect IQ) runs timers you send from GRIT on your iPhone. The transfer uses Garmin’s Connect IQ Mobile SDK through the Garmin Connect app on your iPhone, which you choose and authorize. GRIT sends the timer, its title and up to 40 short exercise lines. It never sends images, recognized text or Health data.</p>
+      <p>The Garmin app stores received plans, a workout in progress and finished results on the watch. If you allow it, it reads wrist heart rate during a workout. Each finished workout, with its times, rounds and up to 240 heart rate readings, goes to GRIT on your iPhone and is saved in your local history. The watch deletes a result after your iPhone confirms it was saved. GRIT on your iPhone stores the watch you selected so it can reconnect; forget it in GRIT under Watch › Garmin Watch App.</p>
+      <p>Data in the GRIT Garmin app is submitted to GRIT on your own devices, not to Garmin and not to me. GRIT uses no Garmin cloud service, does not upload activities to Garmin Connect and does not record FIT files. Garmin Connect and Garmin’s own services are covered by Garmin’s privacy policy. Uninstalling the GRIT app from the watch removes its stored plans and any results not yet sent.</p>
       <p>Live Activities may display your workout time and recent pulse on the Lock Screen and Dynamic Island. You can turn off Live Activities for GRIT in Settings.</p>
       <h2>Camera, microphone and Photos</h2>
       <p>Recording is optional. GRIT requests camera access for video and microphone access if you enable sound. Recording continues while the timer is paused. Your overlay can include a name, workout title, timer, phase, heart rate, date and time. Review the options before recording.</p>
       <p>GRIT saves the original clip and overlay information locally while preparing the finished video. After a successful export it removes the working files and keeps the finished video. If export fails, the original and available overlay data may remain for recovery.</p>
       <p>With add-only permission, GRIT also saves the finished video to Photos after the workout is saved. GRIT remembers successful imports to avoid duplicates. It does not browse your photo library. If iCloud Photos is enabled, Apple may sync that separate copy.</p>
+      <h2>Scanning workouts</h2>
+      <p>You can import screenshots, take a photo of a workout plan or share images to GRIT from another app. Text is recognized on your device. Images are not uploaded or added to Photos. GRIT receives only the images you select.</p>
+      <p>Images imported inside the app are discarded when you close the scan. Images shared from another app, and unfinished sections you keep for later, stay on your device until you finish or delete the import, for at most 7 days after you last open it. They are excluded from device backups. Templates and workout history keep the exercises and timer, never the images.</p>
       <h2>Sharing and backups</h2>
       <p>You choose whether to share a report, a finished video or an available camera original through the system share sheet. Reports may contain heart rate and workout details. GRIT creates a temporary PNG for sharing and removes it when the share session ends. The recipients and services you select manage their own copies.</p>
+      <p>Story images are created on your device. The date and heart rate are hidden unless you turn them on. You can save a separate image to Photos, share a PNG or copy a transparent sticker. Copying a sticker replaces the device clipboard with the selected image for up to five minutes. The app you select in the iOS share sheet controls its copy. GRIT never posts automatically.</p>
       <p>GRIT has no cloud sync service. Your device backup settings may include app files in backups. You can manage backups in your device or computer settings.</p>
       <h2>Retention and your controls</h2>
       <p>Saved workouts remain in the app until you delete them or delete GRIT. You can use the timer without granting camera, microphone, Bluetooth or Photos access.</p>
       <ul>
         <li>Swipe left in <strong>History</strong> and choose <strong>Delete</strong> to remove a workout, its readings and its local video. Delete any copies in Photos separately.</li>
-        <li>In <strong>Heart rate sensor</strong>, choose <strong>Disconnect</strong> to forget a connected sensor. Set your maximum to <strong>Not set</strong> to clear it for future workouts. Earlier reports retain their recorded values.</li>
+        <li>On Apple Watch, turn off <strong>Save to Health</strong> in GRIT settings, and manage access in the Health app under Sharing › Apps. Workouts already saved to Health stay there until you delete them in Health.</li>
+        <li>In <strong>Heart Rate</strong>, choose <strong>Disconnect</strong> to forget a connected sensor. Set your maximum to <strong>Not set</strong> to clear it for future workouts. Earlier reports retain their recorded values.</li>
         <li>To withdraw permission, open Settings and change access for GRIT. Changing a permission does not remove existing records.</li>
         <li>Deleting the app removes its local data, including any leftover working files. Offloading the app preserves data. Backups and copies you shared are managed separately.</li>
       </ul>
